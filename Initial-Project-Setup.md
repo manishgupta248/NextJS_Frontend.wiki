@@ -190,6 +190,10 @@ For scalability and learning, maintain detailed documentation. Let’s use a `do
    ```
 
 3. **Commit Changes (Optional)**:
+- To remove old/default git
+```bash
+   Remove-Item -Recurse -Force .git
+```
    If using Git:
    ```bash
    git init
